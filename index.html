@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сабақ кестесі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Сабақ кестесі басқару панелімен</h1>
+    </header>
+
+    <main class="container">
+        <section class="admin-panel">
+            <h3>➕ Жаңа сабақ қосу</h3>
+            <form id="schedule-form">
+                <div class="form-group">
+                    <label for="lesson-day">Апта күні:</label>
+                    <select id="lesson-day" required>
+                        <option value="monday">Дүйсенбі</option>
+                        <option value="tuesday">Сейсенбі</option>
+                        <option value="wednesday">Сәрсенбі</option>
+                        <option value="thursday">Бейсенбі</option>
+                        <option value="friday">Жұма</option>
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="lesson-time">Уақыты:</label>
+                        <input type="time" id="lesson-time" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lesson-room">Аудитория/Кабинет:</label>
+                        <input type="text" id="lesson-room" placeholder="мыс: 402 немесе Спортзал" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="lesson-subject">Пән атауы:</label>
+                    <input type="text" id="lesson-subject" placeholder="мыс: Веб-бағдарламалау" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="lesson-teacher">Оқытушы:</label>
+                    <input type="text" id="lesson-teacher" placeholder="мыс: Асанәлі Ә.М." required>
+                </div>
+
+                <button type="submit" class="submit-btn">Кестеге қосу</button>
+            </form>
+        </section>
+
+        <nav class="days-nav">
+            <button class="day-btn active" data-day="monday">Дс</button>
+            <button class="day-btn" data-day="tuesday">Сс</button>
+            <button class="day-btn" data-day="wednesday">Ср</button>
+            <button class="day-btn" data-day="thursday">Бс</button>
+            <button class="day-btn" data-day="friday">Жм</button>
+        </nav>
+
+        <section id="schedule-container" class="schedule-grid">
+            </section>
+    </main>
+
+    <footer class="contact-footer">
+        <hr class="footer-divider">
+        <p class="contact-text">Сұрақтарыңыз болса, хабарласыңыз немесе хабарлама қалдырыңыз:</p>
+        
+        <div class="contact-links">
+            <a href="https://wa.me/7773581134" target="_blank" class="contact-btn whatsapp-btn">
+                💬 WhatsApp-қа жазу
+            </a>
+            
+            <a href="kabaijaina@gmail.com" class="contact-btn email-btn">
+                ✉️ Біздің Email
+            </a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
